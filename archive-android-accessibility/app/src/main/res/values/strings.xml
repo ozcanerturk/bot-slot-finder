@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Slot Finder</string>
+    <string name="accessibility_service_label">Slot Finder Otomasyonu</string>
+    <string name="accessibility_service_description">Senin yerine seçtiğin uygulamada slot/randevu arar ve ayarına göre alır. Giriş ve doğrulama adımlarına dokunmaz; yalnızca sen açtıktan sonra çalışır.</string>
+</resources>

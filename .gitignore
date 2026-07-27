@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Çalışma çıktıları
+debug/
+
+# macOS
+.DS_Store
+
+# Eski Android denemesinin build çıktıları
+.gradle/
+archive-android-accessibility/**/build/
+archive-android-accessibility/**/.gradle/
+archive-android-accessibility/local.properties

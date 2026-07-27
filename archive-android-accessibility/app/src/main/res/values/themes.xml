@@ -1,0 +1,4 @@
+<resources>
+    <!-- Compose tabanlı uygulama; sistem Material teması yeterli. -->
+    <style name="Theme.SlotFinder" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

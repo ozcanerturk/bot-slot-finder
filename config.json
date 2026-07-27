@@ -1,0 +1,59 @@
+{
+  "device": "",
+  "mode": "sessions",
+  "ocr_lang": "tur+eng",
+  "tess_config": "--oem 3 --psm 6",
+  "tesseract_cmd": "",
+  "region": [0, 0.40, 1.0, 0.60],
+
+  "sessions": {
+    "min_duration_minutes": 180,
+    "window_start": "12:15",
+    "window_end": "15:30",
+    "auto_book": true,
+    "book_button_text": "Ayırt",
+    "confirm_button_texts": ["Slot ayırt", "Takası ayırt"],
+    "confirm_wait_sec": 1.2,
+    "tap_jitter_px": 16
+  },
+
+  "keywords": ["Müsait"],
+  "match_mode": "all",
+  "must_not_contain": [],
+
+  "refresh": {
+    "method": "swipe",
+    "interval_min_sec": 3,
+    "interval_max_sec": 8,
+    "interval_distribution": "lognormal",
+    "long_break_chance": 0.05,
+    "long_break_sec": [25, 50],
+    "settle_sec": 1.0,
+    "swipe": { "x": null, "y1": null, "y2": null, "duration_ms": 500 },
+    "tap": { "x": null, "y": null },
+    "key": "KEYCODE_F5"
+  },
+
+  "recovery": {
+    "enabled": true,
+    "error_keywords": ["recaptcha", "captcha", "robot", "doğrula", "dogrula", "verify",
+                       "too many", "try again", "tekrar dene", "rate limit"],
+    "method": "airplane",
+    "on_wait_sec": [2, 5],
+    "reconnect_wait_sec": [6, 12],
+    "cooldown_sec": [12, 30],
+    "max_recoveries": 30,
+    "stop_after": 3,
+    "stop_window_sec": 300
+  },
+
+  "alarm": {
+    "sound": "/System/Library/Sounds/Sosumi.aiff",
+    "repeat": 12,
+    "notify": true,
+    "say": "Uygun seans bulundu, hemen kontrol et"
+  },
+
+  "stop_on_match": true,
+  "save_debug": false
+}
